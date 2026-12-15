@@ -21,13 +21,13 @@ No browsers are needed: all tests use the `request` fixture.
 
 ## How to run
 
-| Goal | Command |
-|---|---|
-| Daily run (HTML report only) | `npx playwright test` (the same as `npm test`)| 
-| One tag | `npx playwright test --grep @smoke` |
-| Save a sprint report | `SPRINT=sprint-2 npx playwright test --grep @sprint-2` |
-| Save the full regression report | `SPRINT=full-suite npx playwright test` |
-| Open the last HTML report | `npx playwright show-report` (the same as `npm run report`)|
+| Goal                            | Command                                                     |
+| ------------------------------- | ----------------------------------------------------------- |
+| Daily run (HTML report only)    | `npx playwright test` (the same as `npm test`)              |
+| One tag                         | `npx playwright test --grep @smoke`                         |
+| Save a sprint report            | `SPRINT=sprint-2 npx playwright test --grep @sprint-2`      |
+| Save the full regression report | `SPRINT=full-suite npx playwright test`                     |
+| Open the last HTML report       | `npx playwright show-report` (the same as `npm run report`) |
 
 With `SPRINT` set, results are also saved to `reports/<SPRINT>/results.json`.
 
@@ -63,9 +63,12 @@ reports/             Saved results.json per sprint and full suite
   - an object per method, when several methods use the list (`{ put, patch, delete }`): `test.fail(!!item.bug?.put, item.bug?.put)`
 
   When the bug is fixed, the test reports "passed unexpectedly", so remove the `bug` field.
+
 - **Data fields:** `params` = query string, `data` = request body (the same names as Playwright's request options).
 - **Cleanup:** tests that create bookings push the id to `createdIds`. The `bookingId` fixture deletes its own booking.
 
 ## CI
 
-GitHub Actions runs the tests on push and pull request to `main`/`master`. Add these repository secrets: `BASE_URL`, `ADMIN_USERNAME`, `ADMIN_PASSWORD`.
+GitHub Actions runs the tests on every push and pull request to `main`/`master`. You can also start a run by hand: `Actions → Playwright Tests → Run workflow`.
+
+Before the first run, add these repository secrets in Settings → Secrets and variables → Actions: `BASE_URL`, `ADMIN_USERNAME`, `ADMIN_PASSWORD`
