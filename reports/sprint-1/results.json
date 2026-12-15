@@ -1,0 +1,1259 @@
+{
+  "config": {
+    "argv": [
+      "/usr/local/bin/node",
+      "/Users/suongdinh/Practice-Restful-Booker-new/node_modules/.bin/playwright",
+      "test",
+      "--grep",
+      "@sprint-1"
+    ],
+    "configFile": "/Users/suongdinh/Practice-Restful-Booker-new/playwright.config.js",
+    "rootDir": "/Users/suongdinh/Practice-Restful-Booker-new/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 5
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/Users/suongdinh/Practice-Restful-Booker-new/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 5
+        },
+        "id": "api",
+        "name": "api",
+        "testDir": "/Users/suongdinh/Practice-Restful-Booker-new/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "/Users/suongdinh/Practice-Restful-Booker-new/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 5
+        },
+        "name": "api",
+        "testDir": "/Users/suongdinh/Practice-Restful-Booker-new/tests",
+        "snapshotDir": "/Users/suongdinh/Practice-Restful-Booker-new/tests",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "https://restful-booker.herokuapp.com",
+          "trace": "on-first-retry"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "webServer": [],
+        "__projectId": "api"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "reports/sprint-1/results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.66.0",
+    "workers": 5,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "api/Booking.spec.js",
+      "file": "api/Booking.spec.js",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Get BookingIds",
+          "file": "api/Booking.spec.js",
+          "line": 17,
+          "column": 6,
+          "specs": [
+            {
+              "title": "BOOK-LIST-01 /booking returns all bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1211,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:15.973Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-ce577428819f035d8a29",
+              "file": "api/Booking.spec.js",
+              "line": 18,
+              "column": 3
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter firstname returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 1868,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:15.980Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-7f3907bd5c99073c97d1",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter lastname returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:15.972Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-ff1ecce3c62c86c9a94a",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter firstname + lastname returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 1858,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:15.969Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-f2901ec82d3fdf7af0fd",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter checkin returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: checkin filter excludes the exact date",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 39,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 1856,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1160\u001b[39m\nReceived array: \u001b[31m[454]\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1160\u001b[39m\nReceived array: \u001b[31m[454]\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 18,
+                          "line": 48
+                        },
+                        "snippet": " \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 18,
+                            "line": 48
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1160\u001b[39m\nReceived array: \u001b[31m[454]\u001b[39m\n\n \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:15.966Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: checkin filter excludes the exact date",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 39,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-523a3-n-returns-bookings-with-200-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 18,
+                        "line": 48
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-dfd3f7bfdaf9c6b32a97",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter checkout returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2180,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:17.195Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-f3803529cb72cb6784b0",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter checkin + checkout returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: checkin filter excludes the exact date",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 39,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "failed",
+                      "duration": 1887,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1183\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1183\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 18,
+                          "line": 48
+                        },
+                        "snippet": " \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 18,
+                            "line": 48
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1183\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m\n\n \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:17.839Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: checkin filter excludes the exact date",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 39,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-73f57-t-returns-bookings-with-200-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 18,
+                        "line": 48
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-01bc7f5233eed1fdf5b4",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-02 /booking with filter firstname + lastname + checkin + checkout returns bookings with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: checkin filter excludes the exact date",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 39,
+                        "column": 12
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 1735,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1180\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1180\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 18,
+                          "line": 48
+                        },
+                        "snippet": " \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 18,
+                            "line": 48
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoContain\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // indexOf\u001b[22m\n\nExpected value: \u001b[32m1180\u001b[39m\nReceived array: \u001b[31m[]\u001b[39m\n\n \u001b[90m 46 |\u001b[39m       \u001b[36mconst\u001b[39m body \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m response\u001b[33m.\u001b[39mjson()\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m       \u001b[36mconst\u001b[39m id \u001b[33m=\u001b[39m body\u001b[33m.\u001b[39mmap((item) \u001b[33m=>\u001b[39m item\u001b[33m.\u001b[39mbookingid)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 48 |\u001b[39m       expect(id)\u001b[33m.\u001b[39mtoContain(bookingId)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 49 |\u001b[39m     })\u001b[33m;\u001b[39m\n \u001b[90m 50 |\u001b[39m   }\n \u001b[90m 51 |\u001b[39m\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:48:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:17.842Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: checkin filter excludes the exact date",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 39,
+                            "column": 12
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-841a7-t-returns-bookings-with-200-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 18,
+                        "line": 48
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-5760d58ed931488ebda1",
+              "file": "api/Booking.spec.js",
+              "line": 35,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-03-firstnameNotExist /booking with invalid name filters returns [] with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 912,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:17.860Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-fc2c7806d8c701339155",
+              "file": "api/Booking.spec.js",
+              "line": 53,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-03-lastnameNotExist /booking with invalid name filters returns [] with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 914,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:17.861Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-4bb1658f4bcd6517f366",
+              "file": "api/Booking.spec.js",
+              "line": 53,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-03-bothNamesNotExist /booking with invalid name filters returns [] with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 894,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:18.775Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-b39f20ac5186edb42dbc",
+              "file": "api/Booking.spec.js",
+              "line": 53,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-04-checkinIncorrectFormat /booking with invalid date filter returns 400",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: invalid date format returns 500 instead of 400",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 77,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "failed",
+                      "duration": 891,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 35,
+                          "line": 84
+                        },
+                        "snippet": " \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 35,
+                            "line": 84
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:18.778Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: invalid date format returns 500 instead of 400",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 77,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-e8497-lid-date-filter-returns-400-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 35,
+                        "line": 84
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-d16f559478f5b81be75c",
+              "file": "api/Booking.spec.js",
+              "line": 71,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-04-checkoutIncorrectFormat /booking with invalid date filter returns 400",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: invalid date format returns 500 instead of 400",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 77,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 896,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 35,
+                          "line": 84
+                        },
+                        "snippet": " \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 35,
+                            "line": 84
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:19.378Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: invalid date format returns 500 instead of 400",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 77,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-b6b10-lid-date-filter-returns-400-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 35,
+                        "line": 84
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-72b843db7772cf1dd5de",
+              "file": "api/Booking.spec.js",
+              "line": 71,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-04-bothDatesIncorrectFormat /booking with invalid date filter returns 400",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [
+                    {
+                      "type": "fail",
+                      "description": "API bug: invalid date format returns 500 instead of 400",
+                      "location": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "line": 77,
+                        "column": 14
+                      }
+                    }
+                  ],
+                  "expectedStatus": "failed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 863,
+                      "error": {
+                        "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m",
+                        "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35",
+                        "location": {
+                          "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                          "column": 35,
+                          "line": 84
+                        },
+                        "snippet": " \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "column": 35,
+                            "line": 84
+                          },
+                          "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m400\u001b[39m\nReceived: \u001b[31m500\u001b[39m\n\n \u001b[90m 82 |\u001b[39m           params\u001b[33m:\u001b[39m param\u001b[33m.\u001b[39mparams\u001b[33m,\u001b[39m\n \u001b[90m 83 |\u001b[39m         })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 84 |\u001b[39m         expect(response\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m400\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 85 |\u001b[39m       }\u001b[33m,\u001b[39m\n \u001b[90m 86 |\u001b[39m     )\u001b[33m;\u001b[39m\n \u001b[90m 87 |\u001b[39m   }\n\u001b[2m    at /Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js:84:35\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:19.582Z",
+                      "annotations": [
+                        {
+                          "type": "fail",
+                          "description": "API bug: invalid date format returns 500 instead of 400",
+                          "location": {
+                            "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                            "line": 77,
+                            "column": 14
+                          }
+                        }
+                      ],
+                      "attachments": [
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "/Users/suongdinh/Practice-Restful-Booker-new/test-results/api-Booking-Get-BookingIds-a2a45-lid-date-filter-returns-400-api/error-context.md"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "/Users/suongdinh/Practice-Restful-Booker-new/tests/api/Booking.spec.js",
+                        "column": 35,
+                        "line": 84
+                      }
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-a5a8f03571f1bf8b5e4d",
+              "file": "api/Booking.spec.js",
+              "line": 71,
+              "column": 5
+            },
+            {
+              "title": "BOOK-LIST-05 /booking with checkout date before checkin returns [] with 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "edge"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 873,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:19.672Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-6c5fd43675a2938d3a75",
+              "file": "api/Booking.spec.js",
+              "line": 89,
+              "column": 3
+            }
+          ]
+        },
+        {
+          "title": "Get Booking",
+          "file": "api/Booking.spec.js",
+          "line": 104,
+          "column": 6,
+          "specs": [
+            {
+              "title": "BOOK-GET-01 /booking/:id with valid id returns booking detail and 200",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "smoke"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 1706,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:19.674Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-6a09125ea5685126c089",
+              "file": "api/Booking.spec.js",
+              "line": 105,
+              "column": 3
+            },
+            {
+              "title": "BOOK-GET-02-non-exist /booking/:id with invalid booking id returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 877,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:19.732Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-5a1952f91f64667104ed",
+              "file": "api/Booking.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "BOOK-GET-02-non-number /booking/:id with invalid booking id returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 864,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:20.280Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-1fd5d46f9855073e280c",
+              "file": "api/Booking.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "BOOK-GET-02-letters followed by number /booking/:id with invalid booking id returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 863,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:20.450Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-56146171f99ffb1ce321",
+              "file": "api/Booking.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "BOOK-GET-02-negative /booking/:id with invalid booking id returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "validation"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 892,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:20.548Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-119ba14c4aad4c333d47",
+              "file": "api/Booking.spec.js",
+              "line": 118,
+              "column": 5
+            },
+            {
+              "title": "BOOK-GET-03-number followed by letters /booking/:id with invalid suffixes returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "edge"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 4,
+                      "status": "passed",
+                      "duration": 1918,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:20.611Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-d27af85ae16d5daabd57",
+              "file": "api/Booking.spec.js",
+              "line": 129,
+              "column": 5
+            },
+            {
+              "title": "BOOK-GET-03-decimal /booking/:id with invalid suffixes returns 404",
+              "ok": true,
+              "tags": [
+                "getbooking",
+                "sprint-1",
+                "edge"
+              ],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "api",
+                  "projectName": "api",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 1681,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-14T09:13:21.146Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "ff840d01a0e3a85a4e62-dfc669913a368e59b6fc",
+              "file": "api/Booking.spec.js",
+              "line": 129,
+              "column": 5
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-14T09:13:15.740Z",
+    "duration": 7095.887,
+    "expected": 22,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
