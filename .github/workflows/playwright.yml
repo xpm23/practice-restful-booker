@@ -5,10 +5,18 @@ on:
     branches: [main, master]
   pull_request:
     branches: [main, master]
+  # Nightly run: remove the "# " from the 2 lines below to turn it on.
+  # Time is in UTC: minute hour day month weekday (23:00 UTC every day)
+  # schedule:
+  #   - cron: "00 23 * * *"
 jobs:
   test:
     timeout-minutes: 60
     runs-on: ubuntu-latest
+    env:
+      BASE_URL: ${{ secrets.BASE_URL }}
+      ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+      ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -16,12 +24,14 @@ jobs:
           node-version: lts/*
       - name: Install dependencies
         run: npm ci
+      # Push, PR and manual runs
       - name: Run smoke tests
+        if: ${{ github.event_name != 'schedule' }}
         run: npx playwright test --grep @smoke
-        env:
-          BASE_URL: ${{ secrets.BASE_URL }}
-          ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
-          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+      # Nightly run only
+      - name: Run full suite (nightly)
+        if: ${{ github.event_name == 'schedule' }}
+        run: npx playwright test
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
