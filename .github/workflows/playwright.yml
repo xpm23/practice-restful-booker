@@ -1,30 +1,57 @@
 name: Playwright Tests
+# Name of each run in the Actions tab: smoke runs show the commit message or the PR title.
+run-name: ${{ github.event_name == 'schedule' && 'Nightly run - full suite' || format('Smoke tests - {0}', github.event.head_commit.message || github.event.pull_request.title || 'run by hand') }}
 on:
   workflow_dispatch:
   push:
     branches: [main, master]
   pull_request:
     branches: [main, master]
+  # Nightly run: remove the "# " from the 2 lines below to turn it on.
+  # Time is in UTC: minute hour day month weekday (23:00 UTC every day)
+  # schedule:
+  #   - cron: "00 23 * * *"
+permissions:
+  contents: read
+# A new run cancels an older run of the same type on the same branch
+concurrency:
+  group: ${{ github.event_name == 'schedule' && 'nightly-' || 'smoke-' }}${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   test:
-    timeout-minutes: 60
+    timeout-minutes: 30
     runs-on: ubuntu-latest
+    env:
+      BASE_URL: ${{ secrets.BASE_URL }}
+      ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
+      ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+      # Nightly run saves reports/full-suite/results.json. Smoke runs save HTML only.
+      SPRINT: ${{ github.event_name == 'schedule' && 'full-suite' || '' }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
         with:
           node-version: lts/*
+          cache: npm
       - name: Install dependencies
         run: npm ci
+      # Push, PR and manual runs
       - name: Run smoke tests
+        if: ${{ github.event_name != 'schedule' }}
         run: npx playwright test --grep @smoke
-        env:
-          BASE_URL: ${{ secrets.BASE_URL }}
-          ADMIN_USERNAME: ${{ secrets.ADMIN_USERNAME }}
-          ADMIN_PASSWORD: ${{ secrets.ADMIN_PASSWORD }}
+      # Nightly run only
+      - name: Run full suite (nightly)
+        if: ${{ github.event_name == 'schedule' }}
+        run: npx playwright test
       - uses: actions/upload-artifact@v7
         if: ${{ !cancelled() }}
         with:
           name: playwright-report
           path: playwright-report/
-          retention-days: 30
+          retention-days: 14
+      - uses: actions/upload-artifact@v7
+        if: ${{ !cancelled() && github.event_name == 'schedule' }}
+        with:
+          name: test-results-json
+          path: reports/full-suite/results.json
+          retention-days: 14
