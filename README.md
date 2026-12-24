@@ -48,7 +48,12 @@ test-data/
   bugs.js            Known API bug texts, used with test.fail()
 tests/
   Auth.spec.js       POST /auth
-  Booking.spec.js    GET, POST, PUT, PATCH, DELETE /booking
+  GetBookingIds.spec.js         GET /booking
+  GetBooking.spec.js            GET /booking/:id
+  CreateBooking.spec.js         POST /booking
+  UpdateBooking.spec.js         PUT /booking/:id
+  PartialUpdateBooking.spec.js  PATCH /booking/:id
+  DeleteBooking.spec.js         DELETE /booking/:id
   Ping.spec.js       GET /ping
 reports/             Saved results.json per sprint and full suite
 ```

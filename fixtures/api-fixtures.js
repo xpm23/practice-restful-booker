@@ -7,7 +7,7 @@ export const test = base.extend({
     await use(await getToken(request));
   },
 
-  bookingId: async ({ request, token }, use) => {
+  bookingId: async ({ request }, use) => {
     const response = await request.post("/booking", { data: newBooking });
 
     if (response.status() !== 200) {
@@ -16,13 +16,13 @@ export const test = base.extend({
     const bookingId = (await response.json()).bookingid;
     await use(bookingId);
 
-    await deleteBooking(request, bookingId, token);
+    await deleteBooking(request, bookingId);
   },
-  createdIds: async ({ request, token }, use) => {
+  createdIds: async ({ request }, use) => {
     const ids = [];
     await use(ids);
     for (const id of ids) {
-      await deleteBooking(request, id, token);
+      await deleteBooking(request, id);
     }
   },
 });

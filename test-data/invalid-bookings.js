@@ -1,5 +1,5 @@
 import { bugs } from "./bugs.js";
-import { newBooking } from "./bookings.js";
+import { newBooking, updatedBooking } from "./bookings.js";
 
 // Bug rule: "bug" is a text when the list is used by ONE method,
 // and an object per method ({ put, patch, ... }) when several methods use it.
@@ -20,25 +20,64 @@ export const invalidIds = [
 
 // ===== Extra text after a valid id (GET): expected 404 =====
 export const invalidIdSuffixes = [
-  { key: "numberThenLetters", suffix: "abc" },
-  { key: "decimal", suffix: ".5" },
+  { key: "numberThenLetters", suffix: "abc", bug: bugs.invalidIdSuffix200 },
+  { key: "decimal", suffix: ".5", bug: bugs.invalidIdSuffix200 },
 ];
 
-// ===== Missing required fields (POST): expected 400 =====
+// ===== Missing required fields (POST, PUT): expected 400 =====
 const requiredFields = [
   "firstname",
   "lastname",
   "totalprice",
   "depositpaid",
   "bookingdates",
+  "additionalneeds",
 ];
-export const missingFieldBookings = [
-  ...requiredFields.map((field) => {
-    const { [field]: removed, ...rest } = newBooking;
-    return { key: field, data: rest, bug: bugs.missingField500 };
+const requiredDates = ["checkin", "checkout"];
+
+// Returns a copy of the object without one field
+function removeField(object, field) {
+  const { [field]: removed, ...rest } = object;
+  return rest;
+}
+
+// One row per missing field, one row per missing date, and one empty body
+function buildMissingFieldRows(booking) {
+  return [
+    ...requiredFields.map((field) => ({
+      key: field,
+      data: removeField(booking, field),
+    })),
+    ...requiredDates.map((date) => ({
+      key: date,
+      data: {
+        ...booking,
+        bookingdates: removeField(booking.bookingdates, date),
+      },
+    })),
+    { key: "allFields", data: {} },
+  ];
+}
+
+// POST: the API returns 500, but accepts a missing additionalneeds (200)
+export const missingFieldBookings = buildMissingFieldRows(newBooking).map(
+  (row) => ({
+    ...row,
+    bug:
+      row.key === "additionalneeds"
+        ? bugs.missingAdditionalneeds200
+        : bugs.missingField500,
   }),
-  { key: "allFields", data: {}, bug: bugs.missingField500 },
-];
+);
+
+// PUT: the API returns 400 (correct), but accepts a missing additionalneeds (200).
+// Uses updatedBooking, so a wrong save is visible (the values differ from newBooking).
+export const missingFieldUpdates = buildMissingFieldRows(updatedBooking).map(
+  (row) =>
+    row.key === "additionalneeds"
+      ? { ...row, bug: bugs.missingAdditionalneeds200 }
+      : row,
+);
 
 // ===== Invalid body (POST, PUT, PATCH): expected 400 and nothing saved =====
 // Known bugs (results of the live API):
